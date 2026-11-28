@@ -2,8 +2,8 @@ LSPU EQUIPTRACK
 Equipment Borrowing Management System
 
 SYSTEM LOGIN
-Username: admin
-Password: admin123
+Username: lspuspccequiptrack@gmail.com
+Password: equiptracksystem
 
 SYSTEM FEATURES
 
@@ -57,16 +57,3 @@ and person types.
 Abstraction:
 Person is an abstract class.
 
-DATA STORAGE
-
-The system uses Java object serialization.
-Records are saved in equiptrack-data.ser.
-
-This version does not require MySQL or MySQL Workbench.
-
-RUNNING THE PROGRAM
-
-1. Open the project folder in Visual Studio Code.
-2. Open src/Main.java.
-3. Click Run.
-4. Login using the administrator credentials.
